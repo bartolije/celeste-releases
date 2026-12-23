@@ -1,10 +1,10 @@
 {
-  "versionCode": 19,
-  "versionName": "1.9.0",
-  "apkUrl": "https://github.com/bartolije/celeste-releases/releases/download/v1.9.0/Celeste-1.9.0.apk",
-  "sha256": "50c8af5ac7031fc84955041ddfdc0fd7fedda661910a018316ef0ac642a6616f",
-  "sizeBytes": 3145538,
+  "versionCode": 20,
+  "versionName": "1.9.1",
+  "apkUrl": "https://github.com/bartolije/celeste-releases/releases/download/v1.9.1/Celeste-1.9.1.apk",
+  "sha256": "9e741cba0f62f685fc45ec8358faec95ffb12b2f08b5fbf15dd6cfa1e419b8ce",
+  "sizeBytes": 3150958,
   "minSdk": 26,
-  "publishedAt": "2026-11-24",
-  "notes": "Orientation plus juste : gyroscope et boussole mieux accordés, tracés coupés au bord de l'écran au lieu de disparaître, et une boussole troublée par du métal ne réclame plus d'être recalibrée."
+  "publishedAt": "2026-12-23",
+  "notes": "Dès la première ouverture, un petit mot d'accueil. Réglages plus clairs, noms du ciel qui ne se chevauchent plus, commandes toujours visibles, mode nuit sans barre blanche."
 }
